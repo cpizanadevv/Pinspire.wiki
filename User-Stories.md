@@ -66,7 +66,7 @@
 # Boards
 ## Create Boards
 As a logged in user, I want to be able to create new Boards.
-> - When I’m on the /new-board page:
+> - When I’m on the `/new-board` page:
 >> - I can name and create a new Board
 >> - I can choose to make Boards private or public 
 >> - I can add/remove Pins to my Boards
@@ -74,17 +74,17 @@ As a logged in user, I want to be able to create new Boards.
 
 ## Viewing Boards
 As a logged in or logged out user, I want to be able to view a selection of Boards.
-> - When I’m on a user’s /profile page:
+> - When I’m on a user’s `/profile` page:
 >> - I can view all the boards created by that user
 >>> - So that I can explore the collections of specific users
 As a logged-in or logged-out user, I want to be able to view a specific Board and its associated pins, comments, and likes.
-> - When I’m on a /board/:board_id page:
+> - When I’m on a `/board/:board_id` page:
 >> - I can view the content of the Board, as well as the associated pins, comments, and likes.
 >>> - So that I can interact with the collections of others, and add my own comments and likes to the pins.
 
 ## Updating Boards
 As a logged-in user, I want to be able to edit my Boards by clicking an Edit button associated with the board anywhere that board appears.
-> - When I’m on the /profile or /board/:board_id page:
+> - When I’m on the `/profile` or `/board/:board_id` page:
 >> - I can click "Edit" to make permanent changes to Boards I have created.
 >> - I can add new pins to my Board.
 >> - I can remove existing pins from my Board.
@@ -92,7 +92,7 @@ As a logged-in user, I want to be able to edit my Boards by clicking an Edit but
 
 ## Deleting Boards
 As a logged-in user, I want to be able to delete my Boards by clicking a Delete button associated with the Board.
-> - When I’m on the /board/:board_id page:
+> - When I’m on the `/board/:board_id` page:
 >> - I can click "Delete" to permanently delete a Board I have created.
 >>> - So that I can remove collections that I no longer want to share publicly.
 
