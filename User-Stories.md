@@ -36,7 +36,7 @@
 
 ## Create Pins
 - As a logged in user, I want to be able to create a new pin so that I can save images with descriptions and links.
-    -  When I'm on the `/new-pin page`:
+    -  When I'm on the `/new-pin` page:
         - I can add an image, title, description, link, and tags
             - So that I can share an image that might inspire others
 
@@ -67,31 +67,31 @@
 
 ## Create Comments
 - As a logged in user, I want to be able to post new comments under a pin .
-    - When I’m on the /pin/:id page:
+    - When I’m on the `/pins/:pin_id` page:
         - I can write and submit a new comment.
             - So that I can share my thoughts on the pin with everyone.
 
 ## Viewing Comments
 - As a logged in or logged out user, I want to be able to view the comments on a pin.
-    - When I’m on the /pin/:id page:
+    - When I’m on the `/pins/:pin_id` page:
         - I can view the comments posted in each pins comment section.
             - So that I can read and interact with the comments of others.
 
 
 - As a logged in or logged out user, I want to be able to view the replies under a specific comment
-    - When I’m on the /pin/:id page:
+    - When I’m on the `/pins/:pin_id` page:
         - I can view the replies under each specific comment posted in a pin.
             - So that I can read and interact with the comments of others and add my own thoughts as a reply to others.
 
 ## Updating Comments
 - As a logged in user, I want to be able to edit my comments by clicking on the edit button associated with my specific comment.
-    - When I’m on the /pin/:id page:
+    - When I’m on the `/pins/:pin_id` page:
         - I can click “Edit” to make permanent changes to the comment I posted.
             - So that I can fix any errors I make in my comment.
 
 ## Deleting Comments
 - As a logged in user, I want to be able to delete my comments by clicking the delete button associated with my comment
-    - When I’m on the /pin/:id page:
+    - When I’m on the `/pins/:pin_id` page:
         - I can click “Delete” to permanently delete the comment I posted.
             - So that I can remove a comment I no longer want to be public
 
