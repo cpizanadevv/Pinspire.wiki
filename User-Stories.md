@@ -128,5 +128,25 @@ As a logged-in user, I want to be able to delete my Boards by clicking a Delete 
         - I can click “Delete” to permanently delete the comment I posted.
             - So that I can remove a comment I no longer want to be public
 
+# Favorites
+
+## View Favorites
+- As a logged in user, I want to be able to view all my liked pins.
+    - When I’m on the `/user_id/your-(website name)-likes` page:
+        - I can view all the pins I liked.
+            - So that I can have all my liked pins in one page to browse through.
+
+## Create Favorite
+- As a logged in user, I want to be able to favorite pins.
+    - When I am on the `pins/pin_id` page:
+        - I can click  ‘Like’ to favorite a pin.
+            - So that I can show people what I like.
+
+## Delete Favorite
+- As a logged in user, I want to be able to unfavorite pins.
+    - When I am on the `pins/pin_id` page:
+        - I can unclick  ‘Like’ to unfavorite a pin
+            - So that I can remove my like when I am no longer interested in the pin
+
 
 
