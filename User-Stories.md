@@ -32,6 +32,37 @@
 >> - I can log out of my account and be redirected to a page displaying recent FauxTweets.
 >>> - So that I can easily log out to keep my information secure.
 
+# Pins
+
+## Create Pins
+- As a logged in user, I want to be able to create a new pin so that I can save images with descriptions and links.
+    -  When I'm on the `/new-pin page`:
+        - I can add an image, title, description, link, and tags
+            - So that I can share an image that might inspire others
+
+## Viewing Pins
+- As a logged in or logged out user, I want to be able to view a selection of images related to pins that I have on my boards.
+
+    - When I'm on the `/pins` page:
+        - I can view a page full of pins
+            - So that I can favorite pins or add them to one of my inspiration boards
+- As a logged in or logged out user, I want to be able to view a specific Pin an it's associated comments and amount of likes.
+    - When I'm on the `/pins/:pin_id`:
+        - I can view the content of the Pin, as well as the associated comments and likes.
+            - So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
+
+## Updating Pins
+- As a logged in user, I want to be able to edit my Pins by clicking an Edit button associated with the Pin anywhere that Pin appears.
+    - When I'm on the `/pins` or `/pins/:pin_id` pages:
+        - I can click "Edit" to make permanent changes to Pins I have posted.
+            - So that I can fix any errors in the title, description, or tags section I make in my Pins.
+
+## Deleting Pins
+- As a logged in user, I want to be able to delete my Pin by clicking a Delete button associated with the Pin anywhere that Pin appears.
+    - When I'm on the  `/pins` or `/pins/:pin_id` pages:
+        - I can click "Delete" to permanently delete a Pin I have posted.
+            - So that when I realize I accidentally added the wrong image, I can easily delete the pin
+
 # Comments
 
 ## Create Comments
