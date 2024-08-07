@@ -20,11 +20,11 @@ CloneName, a Pinterest clone, is a website for users to make inspiration boards 
 - Users should be able to see all Pins they favorited.
 - Users should be able to favorite Pins.
 - Users should be able to unfavorite Pins.
-## Bonus: Labels
-- Users should be able to view labels on Pins.
-- Users should be able to add labels to their Pins.
-- Users should be able to update labels on their Pins.
-- Users should be able to delete labels from their Pins.
+## Bonus: Tags
+- Users should be able to view tags on Pins.
+- Users should be able to add tags to their Pins.
+- Users should be able to update tags on their Pins.
+- Users should be able to delete tags from their Pins.
 ## Bonus: Search
 - Users should be able to create a search by label.
 - Users should be able to view results of their search.
